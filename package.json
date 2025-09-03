@@ -1,0 +1,21 @@
+{
+  "name": "google-maps-website-generator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.61.0",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.2",
+    "fs-extra": "^11.3.1",
+    "googleapis": "^159.0.0",
+    "puppeteer": "^24.18.0"
+  }
+}
